@@ -5,7 +5,24 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mytube</title>
 </head>
+
+<style>
+  <div class="pagina">
+    <header class="header">Topo</header>
+    <nav class="sidebar">Menu</nav>
+    <main class="main">Conteúdo</main>
+    <footer class="footer">Rodapé</footer>
+  </div>
+  .pagina {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    grid-template-areas:
+      "header header"
+      "sidebar main"
+      "footer footer";
+  }
 </style>
+
 </head>
 
 <body>
@@ -16,7 +33,7 @@
 
 <main>
   <div class="video">
-    <iframe
+    <iframe class="pagina"
       src="https://www.youtube-nocookie.com/embed/FzG4uDgje3M"
       title="Youtubson"
       allowfullscreen>
@@ -24,19 +41,19 @@
 
 
     
-    <iframe
+    <iframe class="pagina"
       src="https://www.youtube-nocookie.com/embed/inyFyWv0vIw"
       title="Meu vídeo"
       allowfullscreen>
     </iframe>
 
-    <iframe
+    <iframeg class="pagina"
       src="https://www.youtube-nocookie.com/embed/QIwKuXacqGY"
       title="Meu vídeo.2"
       allowfullscreen>
     </iframe>
 
-    <iframe
+    <iframe class="pagina"
       src="https://www.youtube-nocookie.com/embed/AWb-Y9nXZkE"
       title="Meu vídeo.2"
       allowfullscreen>
