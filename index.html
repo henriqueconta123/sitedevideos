@@ -8,26 +8,22 @@
 
 <style>
   
-  .pagina {
+  .gridv {
     display: grid;
-    grid-template-columns: 1fr 3fr;
-    grid-template-areas:
-      "header header"
-      "sidebar main"
-      "footer footer";
+    grid-template-columns: repeat(auto-fit, minmax(gap: 16px;));
+    }
+
+  .video-item {width: 100%;
+    aspect-ratio: 16 / 9;
+    border: 0;
+    border-radius: 8px;
+
   }
 </style>
 
 </head>
 
 <body>
-
-<div class="pagina">
-    <header class="header">Topo</header>
-    <nav class="sidebar">Menu</nav>
-    <main class="main">Conteúdo</main>
-    <footer class="footer">Rodapé</footer>
-  </div>
 
 <header>
   <h1>Meu Vídeo</h1>
